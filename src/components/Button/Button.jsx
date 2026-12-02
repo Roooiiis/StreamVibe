@@ -9,7 +9,7 @@ const Button = (props) => {
     href,
     target,
     /**
-     * "transparent" | '' (default) | "black-10"
+     * "transparent" | '' (default) | "black-10" | "black-08"
      */
     mode = '',
     label,
